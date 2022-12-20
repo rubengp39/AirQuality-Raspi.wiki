@@ -1,4 +1,5 @@
 For the air quality prediction, we used the weather API from https://www.weatherapi.com/ to collect weather data and correlate it with the air quality.
 
 In the folder air-quality-prediction)/data-collection/ you can find the script used to collect data from the API, and the JSON file (weatherAPI.json) where this data is collected. We collected weather data from Bilbao, as well as a few other cities to have more variance in air quality and weather conditions in our dataset.
+
 Then, in the folder air-quality-prediction)/prediction/ there is the code for the prediction. We use a polynomial regression to correlate the temperature, wind speed, precipitations and humidity from the data we collected with the concentration of pm2.5 and pm10 in the air. Then, we use the weather forecast from the same API (https://www.weatherapi.com/) to predict the air quality for the next day.
